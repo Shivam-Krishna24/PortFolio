@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shivam Krishna — Software Engineer | Backend & AI</title>
+<meta name="claude:search" content="Dark, futuristic personal portfolio for Shivam Krishna, a software engineer focused on backend and AI engineering. Visitors browse experience, three projects with architecture flows, achievements and education, and chat with a built-in portfolio assistant. Resembles an AI startup landing page with violet accents.">
+<meta name="description" content="Portfolio of Shivam Krishna, Software Engineer specializing in backend engineering, AI/ML and full-stack development.">
+<meta property="og:title" content="Shivam Krishna — Software Engineer | Backend & AI">
+<meta property="og:description" content="Engineering Intelligent Systems. Building Scalable Solutions.">
+<meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+<style>
+:root{color-scheme:dark;--bg:#09090F;--bg2:#11111B;--card:#151522;--p:#8B5CF6;--s:#6366F1;--h:#A78BFA;--t:#F8FAFC;--t2:#A1A1AA;--b:#272735;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--t);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.15;margin:0}
+section{padding:96px 24px;position:relative}
+section:nth-of-type(even){background:var(--bg2)}
+.w{max-width:1120px;margin:0 auto}
+.eyebrow{color:var(--h);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:10px 0 40px;letter-spacing:-.02em}
+.grad{background:linear-gradient(90deg,var(--h),var(--s));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;border:1px solid var(--b);font-weight:600;font-size:.95rem;cursor:pointer;background:transparent;color:var(--t);min-height:44px;transition:.25s}
+.btn:hover{border-color:var(--p);box-shadow:0 0 24px #8b5cf633;transform:translateY(-2px)}
+.btn.pri{background:linear-gradient(135deg,var(--p),var(--s));border-color:transparent}
+.pending{opacity:.55;cursor:not-allowed}
+:focus-visible{outline:2px solid var(--h);outline-offset:3px}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;background:#09090fb3;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--b);padding-top:env(safe-area-inset-top,0px)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px;padding:0 24px}
+.logo{font-weight:800;font-size:1.3rem;letter-spacing:.04em}.logo span{color:var(--p)}
+.links{display:flex;gap:6px;align-items:center}
+.links a{padding:8px 12px;border-radius:8px;color:var(--t2);font-size:.92rem;position:relative}
+.links a.on,.links a:hover{color:var(--t)}
+.links a.on::after{content:"";position:absolute;left:12px;right:12px;bottom:2px;height:2px;background:var(--p);border-radius:2px;box-shadow:0 0 10px var(--p)}
+.links .btn{padding:8px 16px;min-height:38px;margin-left:8px}
+#burger{display:none;background:none;border:1px solid var(--b);color:var(--t);border-radius:8px;width:44px;height:44px;font-size:1.2rem}
+@media(max-width:860px){#burger{display:block}.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:#0d0d16f5;padding:12px 24px 20px;border-bottom:1px solid var(--b)}.links.open{display:flex}.links .btn{margin:8px 0 0;justify-content:center}}
+/* hero */
+#home{min-height:100vh;display:flex;align-items:center;padding-top:120px;overflow:hidden;background:radial-gradient(60% 50% at 80% 20%,#8b5cf61f,transparent),radial-gradient(40% 40% at 10% 90%,#6366f11a,transparent),var(--bg)}
+#net{position:absolute;inset:0;width:100%;height:100%;opacity:.55;pointer-events:none}
+#home .w{position:relative;z-index:1}
+#home h1{font-size:clamp(2.3rem,6vw,4.4rem);letter-spacing:-.03em;margin:16px 0 22px}
+#home p.lead{max-width:640px;color:var(--t2);font-size:1.1rem}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}
+.pill{border:1px solid var(--b);background:#15152299;padding:6px 14px;border-radius:99px;font-size:.85rem;color:var(--h)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:44px}
+.stats{display:flex;flex-wrap:wrap;gap:36px;border-top:1px solid var(--b);padding-top:26px;max-width:720px}
+.stats b{display:block;font-size:1.9rem;color:var(--t)}.stats span{color:var(--t2);font-size:.85rem}
+.scroll{position:absolute;bottom:22px;left:50%;width:22px;height:36px;border:2px solid var(--b);border-radius:12px;z-index:1}
+.scroll::after{content:"";position:absolute;left:50%;top:6px;width:4px;height:7px;margin-left:-2px;background:var(--h);border-radius:2px;animation:sc 1.8s infinite}
+@keyframes sc{50%{transform:translateY(10px);opacity:.2}}
+/* cards */
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--b);border-radius:16px;padding:26px;transition:.3s}
+.card:hover{transform:translateY(-5px);border-color:#8b5cf688;box-shadow:0 12px 40px #8b5cf61f}
+.card h3{font-size:1.1rem;margin:10px 0 8px}.card p{color:var(--t2);margin:0;font-size:.95rem}
+.ic{width:42px;height:42px;border-radius:10px;display:grid;place-items:center;background:#8b5cf61f;color:var(--h);font-size:1.2rem}
+.about p{color:var(--t2);max-width:760px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tag{font-size:.8rem;padding:5px 11px;border-radius:8px;background:#0d0d16;border:1px solid var(--b);color:#d4d4dc;transition:.2s}
+.tag:hover{border-color:var(--p);color:var(--t)}
+.card h3.cat{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--h);margin:0}
+/* timeline */
+.tl{border-left:2px solid var(--b);padding-left:30px;position:relative;margin-left:8px}
+.tl::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--p);box-shadow:0 0 16px var(--p)}
+.tl .meta{color:var(--h);font-size:.9rem;margin:4px 0 14px}
+ul.ck{padding:0;margin:14px 0 0;list-style:none;display:grid;gap:9px}
+ul.ck li{padding-left:24px;position:relative;color:var(--t2);font-size:.95rem}
+ul.ck li::before{content:"▹";position:absolute;left:0;color:var(--p)}
+/* projects */
+.proj{display:grid;gap:18px;margin-bottom:24px}
+.proj .top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start}
+.flag{font-size:.72rem;background:linear-gradient(135deg,var(--p),var(--s));padding:3px 10px;border-radius:99px;font-weight:700;letter-spacing:.06em}
+.sub{color:var(--h);font-size:.9rem;margin-top:4px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:#0d0d16;border:1px solid var(--b);border-radius:12px;padding:14px}
+.flow span{background:var(--card);border:1px solid #3b3b55;border-radius:8px;padding:6px 11px;font-size:.8rem}
+.flow i{color:var(--p);font-style:normal}
+.det{display:none;border-top:1px dashed var(--b);padding-top:16px}.det.open{display:block}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.acts .btn{padding:8px 16px;min-height:40px;font-size:.88rem}
+.note{color:var(--t2);font-size:.82rem}
+/* ach */
+.ach b{font-size:2.4rem;display:block}
+.ed{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+/* contact */
+#contact{text-align:center;background:radial-gradient(50% 60% at 50% 100%,#8b5cf622,transparent),var(--bg)!important}
+#contact p{color:var(--t2);max-width:560px;margin:0 auto 28px}
+.soc{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:18px}
+footer{padding:28px 24px;text-align:center;color:var(--t2);font-size:.85rem;border-top:1px solid var(--b)}
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+/* chat */
+#fab{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:60;width:60px;height:60px;border-radius:50%;border:none;background:linear-gradient(135deg,var(--p),var(--s));color:#fff;font-size:1.5rem;cursor:pointer;box-shadow:0 0 0 0 #8b5cf688,0 8px 30px #8b5cf655;animation:pulse 2.6s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 16px #8b5cf600,0 8px 30px #8b5cf655}}
+#chat{position:fixed;right:20px;bottom:calc(92px + env(safe-area-inset-bottom,0px));z-index:60;width:380px;max-width:calc(100vw - 24px);height:560px;max-height:calc(100vh - 120px);display:flex;flex-direction:column;background:#11111bdd;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid #3b3b55;border-radius:18px;box-shadow:0 20px 60px #000a;opacity:0;transform:translateY(20px) scale(.96);pointer-events:none;transition:.3s}
+#chat.open{opacity:1;transform:none;pointer-events:auto}
+@media(max-width:560px){#chat{right:0;left:0;bottom:0;width:100%;max-width:100%;height:85vh;border-radius:18px 18px 0 0;max-height:none}#fab{right:16px}}
+.ch{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid var(--b)}
+.av{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--p),var(--s));display:grid;place-items:center}
+.ch small{color:#4ade80;display:block;font-size:.75rem}.ch small::before{content:"● "}
+.ch button{margin-left:auto;background:none;border:none;color:var(--t2);font-size:1.3rem;cursor:pointer;min-width:44px;min-height:44px}
+#msgs{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
+.m{max-width:86%;padding:10px 14px;border-radius:14px;font-size:.9rem;line-height:1.5;white-space:pre-line}
+.m.a{background:var(--card);border:1px solid var(--b);align-self:flex-start;border-bottom-left-radius:4px}
+.m.u{background:linear-gradient(135deg,var(--p),var(--s));align-self:flex-end;border-bottom-right-radius:4px}
+.typing span{display:inline-block;width:6px;height:6px;margin:0 2px;border-radius:50%;background:var(--h);animation:bl 1.2s infinite}
+.typing span:nth-child(2){animation-delay:.2s}.typing span:nth-child(3){animation-delay:.4s}
+@keyframes bl{50%{opacity:.2;transform:translateY(-3px)}}
+.sg{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 8px}
+.sg button{background:#0d0d16;border:1px solid var(--b);color:var(--h);border-radius:99px;padding:6px 12px;font-size:.76rem;cursor:pointer}
+.sg button:hover{border-color:var(--p)}
+#cf{display:flex;gap:8px;padding:12px;border-top:1px solid var(--b)}
+#cf input{flex:1;background:#0d0d16;border:1px solid var(--b);color:var(--t);border-radius:10px;padding:10px 12px;font:inherit;min-width:0}
+#cf button{background:var(--p);border:none;color:#fff;border-radius:10px;padding:0 16px;cursor:pointer;min-height:44px}
+.card{position:relative}
+.card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(320px circle at var(--mx,50%) var(--my,50%),#8b5cf62b,transparent 60%)}
+.card:hover::after{opacity:1}
+.card.tilt{transition:transform .12s,border-color .3s,box-shadow .3s,opacity .7s}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;animation:fl 14s ease-in-out infinite}
+.o1{width:380px;height:380px;background:#8b5cf635;right:-60px;top:60px}
+.o2{width:300px;height:300px;background:#6366f12e;left:-80px;bottom:40px;animation-delay:-6s}
+@keyframes fl{50%{transform:translate(40px,-50px) scale(1.15)}}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hl>*{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+.hl>:nth-child(2){animation-delay:.1s}.hl>:nth-child(3){animation-delay:.2s}.hl>:nth-child(4){animation-delay:.3s}.hl>:nth-child(5){animation-delay:.4s}.hl>:nth-child(6){animation-delay:.5s}.hl>:nth-child(7){animation-delay:.6s}
+@keyframes up{from{opacity:0;transform:translateY(30px)}}
+.rot{font-size:1.15rem;color:var(--t2);margin-top:20px}.rot b{color:var(--h);border-right:2px solid var(--p);padding-right:4px;animation:cur .8s steps(1) infinite}
+@keyframes cur{50%{border-color:transparent}}
+.ph{position:relative;width:100%;max-width:400px;aspect-ratio:1;margin:auto;animation:up 1s .3s both;transform-style:preserve-3d}
+.ring{position:absolute;inset:-6%;border-radius:50%;border:1px dashed #8b5cf666;animation:spin 28s linear infinite}
+.ring.r2{inset:-16%;border-style:solid;border-color:#6366f126;animation-duration:44s;animation-direction:reverse}
+.ring::before{content:"";position:absolute;top:-5px;left:50%;width:10px;height:10px;border-radius:50%;background:var(--h);box-shadow:0 0 16px var(--p)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.pic{position:absolute;inset:0;border-radius:32px;overflow:hidden;border:1px solid #8b5cf666;background:linear-gradient(145deg,#1b1b30,#0d0d16);box-shadow:0 0 60px #8b5cf62e,inset 0 0 40px #8b5cf614;cursor:pointer;display:grid;place-items:center;text-align:center;transition:box-shadow .4s,border-color .4s}
+.pic:hover{border-color:var(--h);box-shadow:0 0 90px #8b5cf64d}
+.pic img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.pic .ini{font-size:4.5rem;font-weight:800}.pic small{display:block;color:var(--t2);font-size:.8rem;margin-top:4px}
+.pic input{display:none}
+.chip{position:absolute;background:#151522e6;border:1px solid #3b3b55;border-radius:12px;padding:8px 14px;font-size:.82rem;font-weight:600;box-shadow:0 10px 30px #0008;backdrop-filter:blur(8px);transition:border-color .3s,color .3s;animation:bob 5s ease-in-out infinite;z-index:2}
+.chip:hover{border-color:var(--p);color:var(--h);box-shadow:0 0 24px #8b5cf655}
+.chip:nth-of-type(2n){animation-delay:-2s}.chip:nth-of-type(3n){animation-delay:-3.5s}
+@keyframes bob{50%{margin-top:-12px}}
+.mq{overflow:hidden;border-block:1px solid var(--b);background:var(--bg2);padding:16px 0;-webkit-mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.mq div{display:flex;gap:44px;width:max-content;animation:mq 32s linear infinite;color:var(--t2);font-weight:600;letter-spacing:.06em;font-size:.9rem}
+.mq:hover div{animation-play-state:paused}.mq span:hover{color:var(--h)}
+@keyframes mq{to{transform:translateX(-50%)}}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--p),var(--s));z-index:70;box-shadow:0 0 12px var(--p)}
+#glow{position:fixed;width:420px;height:420px;margin:-210px 0 0 -210px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle,#8b5cf61a,transparent 65%);transition:opacity .3s}
+.tag{display:inline-block}.tag:hover{transform:translateY(-3px)}
+.ic{transition:.3s}.card:hover .ic{transform:rotate(-8deg) scale(1.12);background:#8b5cf63d}
+.flow span{transition:.25s}.flow span:hover{transform:translateY(-3px);border-color:var(--p);color:var(--h)}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.ph{max-width:280px;margin-top:20px}.chip{font-size:.72rem;padding:5px 10px}#glow{display:none}}
+.btn{position:relative;overflow:hidden}
+.btn::before{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,#ffffff2e 50%,transparent 70%);transform:translateX(-120%);transition:transform .6s;pointer-events:none}
+.btn:hover::before{transform:translateX(120%)}
+.btn[data-d]::after{content:'→';display:inline-block;transition:transform .3s}.proj:hover .btn[data-d]::after{transform:translateX(6px)}
+.soc .btn:hover{border-color:var(--h)}
+.links a:not(.btn)::before{content:'';position:absolute;left:12px;right:12px;bottom:2px;height:2px;background:var(--h);transform:scaleX(0);transform-origin:right;transition:transform .35s}.links a:not(.btn):hover::before{transform:scaleX(1);transform-origin:left}
+body.cur,body.cur a,body.cur button,body.cur label{cursor:none}body.cur input{cursor:text}
+#cd,#cr{position:fixed;left:0;top:0;pointer-events:none;z-index:100;border-radius:50%}
+#cd{width:6px;height:6px;margin:-3px;background:var(--h)}
+#cr{width:36px;height:36px;margin:-18px;border:1px solid #a78bfa99;transition:width .25s,height .25s,margin .25s,background .25s}
+#cr.h{width:60px;height:60px;margin:-30px;background:#8b5cf61f;border-color:var(--p)}
+.wd{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.12em;margin-bottom:-.12em}
+.wd>span{display:inline-block;transform:translateY(115%);animation:wup .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(.25s + var(--i)*.09s)}
+@keyframes wup{to{transform:none}}
+.hd{clip-path:inset(0 100% 0 0);transition:clip-path 1s cubic-bezier(.7,0,.2,1)}.in .hd,.hd.in{clip-path:inset(0)}
+#projlist{display:grid;grid-template-columns:1fr 1fr;gap:24px}.proj{margin-bottom:0;transform-style:preserve-3d}
+.feat{grid-column:1/-1;padding:40px;border-color:#8b5cf655;background:linear-gradient(145deg,#1c1c32,var(--card))}.feat h3{font-size:2.3rem!important;letter-spacing:-.02em}
+.proj::before{content:'';position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),var(--h),transparent 60%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}.proj:hover::before{opacity:1}
+.proj .tag{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s,border-color .2s,color .2s;transition-delay:calc(var(--i,0)*45ms)}.proj.in .tag{opacity:1;transform:none}.proj.in .tag:hover{transform:translateY(-3px);transition-delay:0s}
+.viz{position:relative;border:1px solid var(--b);border-radius:12px;background:#0d0d16;padding:10px;overflow:hidden;transition:transform .25s}.viz svg{width:100%;height:100px;display:block}.feat .viz svg{height:140px}.viz small{position:absolute;right:10px;bottom:6px;color:#6b6b7a;font-size:.68rem}
+.ln path,.wv{stroke:#8b5cf6;stroke-width:1.4;fill:none;stroke-dasharray:6 6;animation:dash 2s linear infinite}.wv{stroke:#6366f1;stroke-width:2.2;stroke-dasharray:10 8}@keyframes dash{to{stroke-dashoffset:-24}}
+.dt circle{fill:#6366f1;opacity:.7;animation:tw 3s ease-in-out infinite}.dt circle:nth-child(odd){animation-delay:-1.5s}@keyframes tw{50%{opacity:.25}}
+.q{fill:var(--h)}.qr{fill:none;stroke:var(--h);transform-origin:200px 60px;animation:rp 2.2s ease-out infinite}@keyframes rp{to{transform:scale(5);opacity:0}}
+.sc{fill:#8b5cf6;opacity:.5;animation:scan 2.4s ease-in-out infinite}@keyframes scan{50%{transform:translateY(74px)}}
+.bar{fill:var(--p);transform-box:fill-box;transform-origin:left;animation:gr 3s ease-in-out infinite}@keyframes gr{0%{transform:scaleX(.1)}60%,100%{transform:scaleX(1)}}
+.feat .flow span{animation:pl 6.4s infinite;animation-delay:calc(var(--i)*.8s)}@keyframes pl{0%,14%,100%{border-color:#3b3b55;box-shadow:none}4%,10%{border-color:var(--p);color:var(--h);box-shadow:0 0 18px #8b5cf666}}
+.tag{cursor:pointer}.tag.rel{border-color:var(--p);color:var(--t);box-shadow:0 0 14px #8b5cf644}.tag.dim{opacity:.25}
+#tp{margin-top:20px;min-height:96px}#tp b{color:var(--h)}.pj{display:inline-block;font-size:.75rem;color:var(--h);border:1px solid #8b5cf655;border-radius:99px;padding:2px 10px;margin:8px 6px 0 0}
+.tlf{position:absolute;left:-2px;top:0;width:2px;height:var(--pg,0%);background:linear-gradient(var(--h),var(--p));box-shadow:0 0 12px var(--p);transition:height .15s linear}
+.bd{font-style:normal;font-size:.62rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:#6366f126;color:#a5b4fc;border-radius:6px;padding:1px 7px;margin-right:8px}.bd.ml{background:#8b5cf633;color:var(--h)}
+.lr{opacity:.3;transform:translateX(12px);transition:opacity .6s,transform .6s}.lr.lv{opacity:1;transform:none}
+#fab{background:radial-gradient(circle at var(--gx,35%) var(--gy,30%),#c4b5fd,var(--p) 40%,var(--s));transition:transform .3s}#fab:hover{transform:scale(1.1)}
+#chat{transform-origin:100% 100%;transition:opacity .3s,transform .5s cubic-bezier(.34,1.4,.64,1)}
+#msgs{scroll-behavior:smooth}.m{animation:pop .5s cubic-bezier(.34,1.56,.64,1)}@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.9)}}
+.sg button{transition:.2s}.sg button:hover{transform:translateY(-2px);background:#1b1b30}
+@media(max-width:860px){#projlist{grid-template-columns:1fr}.feat{padding:26px}.feat h3{font-size:1.8rem!important}}
+@media(prefers-reduced-motion:reduce){.wd>span{transform:none!important}.hd{clip-path:none!important}.proj .tag{opacity:1!important;transform:none!important}}
+body.intro{overflow:hidden}
+body.intro:not(.go) .hl>*,body.intro:not(.go) .ph,body.intro:not(.go) .wd>span{animation-play-state:paused}
+#cin,#idn,#skip{animation:cinOut .01s 7s forwards}@keyframes cinOut{to{opacity:0;visibility:hidden}}
+#cin{position:fixed;inset:0;z-index:200;pointer-events:none}#cw,#cv,#ov,#scrim{position:absolute;inset:0}
+#ov{background:radial-gradient(circle at 50% 50%,#1a0d33,#09090F 55%);--r:0px;-webkit-mask-image:radial-gradient(circle at 50% 50%,transparent calc(var(--r) - 30px),#000 var(--r));mask-image:radial-gradient(circle at 50% 50%,transparent calc(var(--r) - 30px),#000 var(--r))}
+#scrim{background:#09090F;opacity:0}
+#idn{position:fixed;inset:0;z-index:202;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;pointer-events:none;padding:0 16px;transition:opacity .5s,transform .5s,filter .5s}
+#idn.out{opacity:0;transform:scale(1.08);filter:blur(6px)}
+#idn .sk{font-size:clamp(2.6rem,10vw,6rem);font-weight:900;letter-spacing:.2em;margin-right:-.2em;opacity:0;transform:scale(.8);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}#idn.a .sk{opacity:1;transform:none}
+#idn .nm{font-size:clamp(1.5rem,6.2vw,4.4rem);font-weight:800;letter-spacing:.14em;white-space:nowrap;margin:6px 0 14px}
+#idn .nm span{display:inline-block;opacity:0;transform:translateY(70%);filter:blur(8px);transition:.7s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i)*45ms)}#idn.b .nm span{opacity:1;transform:none;filter:none}
+#idn .sb{font-size:clamp(.6rem,1.8vw,.95rem);color:var(--h);letter-spacing:.3em;opacity:0;transition:opacity .8s,letter-spacing 1s}#idn.c .sb{opacity:1;letter-spacing:.2em}
+#skip{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:203;background:#15152299;border:1px solid var(--b);color:var(--t2);border-radius:99px;padding:8px 18px;font:inherit;font-size:.8rem;cursor:pointer;min-height:40px}#skip:hover{color:var(--t);border-color:var(--p)}
+.bgn{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;font-weight:900;font-size:clamp(4rem,19vw,17rem);line-height:.86;letter-spacing:-.04em;pointer-events:none;z-index:0;color:#8b5cf60d;-webkit-text-stroke:1px #8b5cf640;white-space:nowrap;opacity:calc(1 - var(--hp,0)*.9)}
+.bgn span{display:block;will-change:transform}
+.bn1{transform:translate3d(calc(var(--hp,0)*-35vw + var(--mx,0)*-30px),calc(var(--my,0)*-16px),0)}.bn2{transform:translate3d(calc(var(--hp,0)*35vw + var(--mx,0)*30px),calc(var(--my,0)*-16px),0)}
+.hl{opacity:calc(1 - var(--hp,0)*1.3);transform:translate3d(calc(var(--mx,0)*10px),calc(var(--hp,0)*-8vh),0)}
+.phw{transform:translate3d(calc(var(--mx,0)*-20px),calc(var(--my,0)*-14px + var(--hp,0)*-10vh),0) scale(calc(1 - var(--hp,0)*.5));opacity:calc(1 - var(--hp,0)*1.15);will-change:transform}
+#home::after{content:'';position:absolute;inset:0;background:#06060b;opacity:calc(var(--hp,0)*.9);pointer-events:none;z-index:2}
+.pic img{filter:grayscale(1) contrast(1.15) brightness(.92)}
+.pic::after{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at calc(50% + var(--mx,0)*90%) calc(28% + var(--my,0)*90%),#a78bfa80,transparent 55%),linear-gradient(200deg,transparent 55%,#09090Fcc);mix-blend-mode:screen}
+.pic{box-shadow:0 0 70px #8b5cf64d,inset 0 0 0 1px #a78bfa66}
+#statement{height:260vh;position:relative;--p:0}
+.st{position:sticky;top:0;height:100vh;display:flex;align-items:center;overflow:hidden;padding:0 24px;background:radial-gradient(55% 55% at calc(25% + var(--p)*50%) 50%,#8b5cf61f,transparent),#06060b}
+.big{font-size:clamp(2.1rem,7.2vw,6rem);font-weight:900;line-height:1.04;letter-spacing:-.03em;margin:14px 0 28px}
+.sl{display:block;overflow:hidden;padding-bottom:.1em}.sl>span{display:block}.sl:nth-child(1)>span{transform:translateY(calc((1 - var(--a1))*115%))}.sl:nth-child(2)>span{transform:translateY(calc((1 - var(--a2))*115%))}
+.sd{max-width:620px;color:var(--t2);font-size:1.1rem;opacity:var(--a3);transform:translateY(calc((1 - var(--a3))*24px))}
+</style>
+</head>
+<body>
+<div id="cin" aria-hidden="true"><div id="cw"><div id="ov"></div><div id="scrim"></div><canvas id="cv"></canvas></div></div>
+<div id="idn" aria-hidden="true"><div class="sk">SK</div><div class="nm" id="nm"></div><div class="sb">SOFTWARE ENGINEER | BACKEND &amp; AI ENGINEER</div></div>
+<button id="skip" type="button">Skip intro ›</button>
+<nav><div class="w">
+<a href="#home" class="logo" aria-label="Shivam Krishna — home">SK<span>.</span></a>
+<button id="burger" aria-label="Toggle menu" aria-expanded="false">☰</button>
+<div class="links" id="links">
+<a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+<a class="btn pri" data-link="resume" download>Resume</a>
+</div></div></nav>
+
+<main>
+<section id="home">
+<canvas id="net" aria-hidden="true"></canvas><div class="orb o1"></div><div class="orb o2"></div>
+<div class="bgn" aria-hidden="true"><span class="bn1">SHIVAM</span><span class="bn2">KRISHNA</span></div>
+<div class="w hero"><div class="hl">
+<div class="eyebrow">Software Engineer | AI &amp; Backend Engineering</div>
+<h1 aria-label='Engineering Intelligent Systems. Building Scalable Solutions.'><span class='wd'><span style='--i:0'>Engineering</span></span> <span class='wd'><span style='--i:1'>Intelligent</span></span> <span class='wd'><span style='--i:2'>Systems.</span></span><br><span class='wd'><span class='grad' style='--i:3'>Building</span></span> <span class='wd'><span class='grad' style='--i:4'>Scalable</span></span> <span class='wd'><span class='grad' style='--i:5'>Solutions.</span></span></h1>
+<p class="lead">Hi, I’m Shivam Krishna — a Software Engineer passionate about building scalable backend systems, intelligent AI applications, and impactful full-stack products.</p>
+<div class="rot">I build <b id="rot">backend systems</b></div>
+<div class="pills"><span class="pill">Backend Engineering</span><span class="pill">Artificial Intelligence &amp; Machine Learning</span><span class="pill">Full-Stack Development</span></div>
+<div class="ctas">
+<a class="btn pri" href="#projects">Explore My Work</a>
+<a class="btn" data-link="resume" download>Download Resume</a>
+<a class="btn" href="#contact">Let’s Connect</a></div>
+<div class="stats">
+<div><b>500+</b><span>LeetCode Problems Solved</span></div>
+<div><b>1,553</b><span>Passing Automated Tests on NyayaAI</span></div>
+<div><b>3</b><span>Featured Engineering Projects</span></div></div></div>
+<div class="phw"><aside class="ph" id="ph" aria-label="Portrait of Shivam Krishna">
+<div class="ring"></div><div class="ring r2"></div>
+<label class="pic" title="Click to add your photo"><span id="phtxt"><span class="ini grad">SK</span><small>Click to add your photo</small></span><input type="file" id="phin" accept="image/*"></label>
+<span class="chip" data-d="28" style="top:2%;left:-8%">Python</span>
+<span class="chip" data-d="-22" style="top:14%;right:-10%">React</span>
+<span class="chip" data-d="34" style="top:46%;left:-14%">Hybrid RAG</span>
+<span class="chip" data-d="-30" style="top:62%;right:-12%">FastAPI</span>
+<span class="chip" data-d="22" style="bottom:4%;left:4%">Node.js</span>
+<span class="chip" data-d="-26" style="bottom:-3%;right:8%">PostgreSQL</span>
+</aside></div></div><div class="scroll" aria-hidden="true"></div>
+</section>
+
+<div id='statement'><div class='st'><div class='w'><div class='eyebrow'>Introduction</div><div role='heading' aria-level='2' class='big'><span class='sl'><span>I BUILD INTELLIGENT SYSTEMS.</span></span><span class='sl'><span class='grad'>I ENGINEER WHAT’S NEXT.</span></span></div><p class='sd'>I’m Shivam Krishna, a software engineer passionate about backend engineering, artificial intelligence, and building practical, scalable software solutions.</p></div></div></div>
+<div class="mq" aria-hidden="true"><div id="mqi"></div></div>
+<section id="about"><div class="w about rv">
+<div class="eyebrow">About</div><h2>Beyond Writing Code.</h2>
+<p>I’m a Computer Science and Engineering student at Vellore Institute of Technology with a strong interest in backend engineering, artificial intelligence, and building practical software solutions.</p>
+<p>I enjoy designing APIs, working with databases, developing intelligent systems, and solving complex engineering problems.</p>
+<p>My experience includes developing full-stack applications, implementing hybrid Retrieval-Augmented Generation systems, integrating machine learning services, and building backend infrastructure for real-world applications.</p>
+<div class="grid" style="margin-top:36px">
+<div class="card"><div class="ic">⚙</div><h3>Backend Engineering</h3><p>Designing REST APIs, authentication systems, database schemas, and scalable application architectures.</p></div>
+<div class="card"><div class="ic">✦</div><h3>AI &amp; Machine Learning</h3><p>Building RAG pipelines, semantic search systems, predictive models, and AI-powered applications.</p></div>
+<div class="card"><div class="ic">◧</div><h3>Full-Stack Development</h3><p>Developing complete products using React, TypeScript, Node.js, Python, and modern databases.</p></div>
+</div></div></section>
+
+<section id="skills"><div class="w rv">
+<div class="eyebrow">Skills</div><h2>Technologies I Work With.</h2>
+<div class="grid" id="skillgrid"></div></div></section>
+
+<section id="experience"><div class="w rv">
+<div class="eyebrow">Experience</div><h2>Experience.</h2>
+<div class="tl card">
+<h3 style="font-size:1.35rem">Software Development Intern — Voxket.ai</h3>
+<div class="meta">March 2026 – June 2026</div>
+<p style="color:var(--t2);margin:0">Worked on backend engineering and machine learning integration for a customer-facing AI Agent Performance Dashboard.</p>
+<ul class="ck">
+<li>Engineered backend REST APIs using Node.js, Express.js, and MongoDB.</li>
+<li>Supported execution metrics including success/failure rates, token consumption, execution duration, hours saved, and operational costs.</li>
+<li>Designed MongoDB schemas and aggregation pipelines.</li>
+<li>Implemented authentication, authorization, validation, error handling, pagination, and filtering.</li>
+<li>Integrated backend APIs with existing React frontend components.</li>
+<li>Developed and integrated a Python Flask-based Random Forest forecasting service with Node.js.</li>
+<li>Predicted next-week token usage using rolling averages, previous-day usage, seasonality, and day-of-week features.</li>
+<li>Evaluated predictions using Mean Squared Error (MSE).</li></ul>
+<div class="tags"><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">MongoDB</span><span class="tag">Flask</span><span class="tag">Random Forest</span><span class="tag">React</span></div>
+</div></div></section>
+
+<section id="projects"><div class="w">
+<div class="eyebrow rv">Projects</div><h2 class="rv">Selected Engineering Projects.</h2>
+<div id="projlist"></div></div></section>
+
+<section id="achievements"><div class="w rv">
+<div class="eyebrow">Achievements</div><h2>Consistency Beyond Projects.</h2>
+<div class="grid">
+<div class="card ach"><b class="grad" data-n="500" data-suf="+">500+</b><p>LeetCode Problems Solved.</p></div>
+<div class="card ach"><b class="grad" data-n="1553">1,553</b><p>Passing Automated Tests on NyayaAI.</p></div>
+<div class="card ach"><b class="grad" style="font-size:1.7rem;padding:12px 0">Technical Team</b><p>Member of Linkpack Club.</p></div>
+</div></div></section>
+
+<section id="education"><div class="w rv">
+<div class="eyebrow">Education</div><h2>Education &amp; Certifications.</h2>
+<div class="ed">
+<div class="card"><div class="eyebrow">2023 – 2027</div><h3 style="font-size:1.25rem">Vellore Institute of Technology</h3><p>B.Tech in Computer Science and Engineering</p><p style="margin-top:8px;color:var(--t)">CGPA: 8.8/10</p></div>
+<div class="card"><div class="eyebrow">Certifications</div>
+<ul class="ck"><li>Meta Full Stack Development Professional Certificate — Coursera.</li><li>NPTEL Introduction to Machine Learning — IIT Madras (Elite + Silver, Top 5%).</li></ul></div>
+</div></div></section>
+
+<section id="contact"><div class="w rv">
+<div class="eyebrow">Contact</div><h2>Have an Interesting Project in Mind?</h2>
+<p>I’m always interested in connecting with people working on software engineering, backend systems, and AI-powered applications.</p>
+<div class="ctas" style="justify-content:center;margin:0">
+<a class="btn pri" href="mailto:shivamkrishna24@gmail.com?subject=Hello%20Shivam">Contact Me</a>
+<a class="btn" href="mailto:shivamkrishna24@gmail.com">shivamkrishna24@gmail.com</a>
+<a class="btn" data-link="resume" download>Resume</a></div>
+<div class="soc"><a class="btn" data-link="linkedin" target="_blank" rel="noopener">LinkedIn</a><a class="btn" data-link="github" target="_blank" rel="noopener">GitHub</a><a class="btn" data-link="leetcode" target="_blank" rel="noopener">LeetCode</a></div>
+</div></section>
+</main>
+<footer>© 2026 Shivam Krishna · Engineering Intelligent Systems. Building Scalable Solutions.</footer>
+
+<button id="fab" aria-label="Open Shivam’s AI Assistant">✦</button>
+<div id="chat" role="dialog" aria-label="Shivam’s AI Assistant">
+<div class="ch"><div class="av">✦</div><div><strong>Shivam’s AI Assistant</strong><small>Online</small></div><button id="cx" aria-label="Close chat">✕</button></div>
+<div id="msgs" aria-live="polite"></div>
+<div class="sg" id="sg"></div>
+<form id="cf"><input id="ci" placeholder="Ask about Shivam’s work…" aria-label="Message" autocomplete="off"><button aria-label="Send">Send</button></form>
+</div>
+
+<script>
+/* ===== EDIT ME: add real URLs here. Empty = shown as disabled. ===== */
+const LINKS={resume:"",linkedin:"",github:"",leetcode:""};
+const PROJECT_LINKS={nyaya:{github:"",demo:""},energy:{github:"https://github.com/Shivam-Krishna24/ai-smart-energy-meter",demo:""},resume:{github:"https://github.com/Shivam-Krishna24/ResumeRank-AI",demo:""}};
+
+const SKILLS={
+"Programming Languages":["C++","Python","JavaScript","TypeScript"],
+"Backend Engineering":["Node.js","Express.js","FastAPI","Flask","SQLAlchemy","REST APIs"],
+"Frontend Development":["React.js","Vite","Tailwind CSS"],
+"Databases & Search":["PostgreSQL","MongoDB","MySQL","pgvector","FAISS"],
+"AI & Machine Learning":["Scikit-learn","Random Forest","Sentence Transformers","Hybrid RAG","Gemini API"],
+"Tools & Testing":["Docker","Git","GitHub","Alembic","Pytest","Vitest"],
+"Core Concepts":["Data Structures and Algorithms","Object-Oriented Programming","System Design","Authentication","API Design"]};
+
+const DOTS=[[60,30],[90,80],[120,45],[150,95],[250,30],[280,85],[320,50],[350,95],[230,100],[170,25],[40,70],[370,35]].map(d=>`<circle cx='${d[0]}' cy='${d[1]}' r='3'/>`).join('');
+const VIZ={
+nyaya:`<svg viewBox='0 0 400 120' aria-hidden='true'><g class='ln'><path d='M200 60L170 25M200 60L150 95M200 60L230 100M200 60L250 30'/></g><g class='dt'>${DOTS}</g><circle class='q' cx='200' cy='60' r='6'/><circle class='qr' cx='200' cy='60' r='6'/></svg><small>Retrieval in embedding space — illustrative</small>`,
+energy:`<svg viewBox='0 0 400 120' aria-hidden='true'><path class='wv' d='M0 60Q25 20 50 60T100 60T150 60T200 60T250 60T300 60T350 60T400 60'/><text x='6' y='108' fill='#a1a1aa' font-size='10'>ESP32</text><text x='350' y='108' fill='#a1a1aa' font-size='10'>Dashboard</text></svg><small>Energy flow — illustrative</small>`,
+resume:`<svg viewBox='0 0 400 120' aria-hidden='true'><rect x='30' y='8' width='90' height='104' rx='8' fill='#151522' stroke='#3b3b55'/><g fill='#3b3b55'><rect x='42' y='24' width='60' height='5' rx='2'/><rect x='42' y='40' width='66' height='5' rx='2'/><rect x='42' y='56' width='50' height='5' rx='2'/><rect x='42' y='72' width='64' height='5' rx='2'/><rect x='42' y='88' width='40' height='5' rx='2'/></g><rect class='sc' x='32' y='14' width='86' height='4' rx='2'/><path d='M140 60h40' stroke='#6366f1' stroke-width='2' stroke-dasharray='4 4'/><rect class='bar' x='200' y='28' width='170' height='12' rx='6'/><rect class='bar' style='animation-delay:.3s' x='200' y='54' width='125' height='12' rx='6'/><rect class='bar' style='animation-delay:.6s' x='200' y='80' width='80' height='12' rx='6'/></svg><small>Candidate matching — illustrative</small>`};
+const PROJECTS=[
+{id:"nyaya",name:"NyayaAI",sub:"AI-Powered Legal Intelligence Platform",flag:"FLAGSHIP",
+tech:["React.js","TypeScript","FastAPI","PostgreSQL","pgvector","SQLAlchemy","Alembic","Docker","Sentence Transformers","Gemini API"],
+desc:"An AI-powered legal intelligence platform built around Indian criminal law, providing context-aware legal assessments and conversations through a hybrid RAG architecture.",
+pts:["Architected modular full-stack REST APIs.","Implemented JWT authentication and Argon2 password hashing.","Developed owner-scoped incident management.","Implemented persistent legal assessments and context-aware conversations.","Indexed 1,059 statutory sections and 1,731 legal chunks across three Indian criminal law statutes.","Implemented 384-dimensional embeddings.","Combined lexical and semantic retrieval using Reciprocal Rank Fusion (RRF).","Implemented citation validation.","Developed database migrations, historical assessment snapshots, transactional message persistence, and concurrency conflict detection.","Achieved 1,553 passing automated backend and frontend tests."],
+flow:["Document Ingestion","Chunking","Embedding Generation","PostgreSQL / pgvector","Hybrid Retrieval","RRF","Gemini API","Contextual Response"]},
+{id:"energy",name:"AI-Enabled IoT Smart Energy Meter",sub:"Energy monitoring and forecasting platform",
+tech:["React.js","Node.js","Express.js","MongoDB Atlas","Python","Scikit-learn","ESP32","Blynk Cloud"],
+desc:"An intelligent energy monitoring and forecasting platform integrating IoT hardware with a full-stack web application and machine learning-based consumption prediction.",
+pts:["Developed backend REST APIs and MongoDB models to process, store, and retrieve timestamped energy readings.","Integrated an ESP32-based smart meter with Blynk Cloud.","Built a React dashboard for live energy monitoring.","Implemented historical consumption visualization and electricity cost estimation.","Developed meter data management functionality.","Trained a Random Forest Regression model using historical energy readings, voltage, current, season, and day-of-week features.","Evaluated predictions using MSE.","Estimated future electricity costs using predicted consumption."],
+flow:["ESP32","Blynk Cloud","Node.js Backend","MongoDB","React Dashboard","ML Forecasting Service"]},
+{id:"resume",name:"ResumeRank AI",sub:"AI-Powered Applicant Tracking System",
+tech:["React.js","Node.js","Express.js","MongoDB","JWT","bcrypt","Multer","Gemini API"],
+desc:"A full-stack applicant tracking system designed to streamline recruitment workflows through resume parsing, skill matching, candidate ranking, and AI-generated candidate summaries.",
+pts:["Built recruiter authentication.","Implemented job management and candidate application tracking.","Developed PDF resume ingestion using Multer and pdf-parse.","Extracted candidate information and technical skills.","Implemented rule-based skill matching and job-specific candidate scoring.","Secured recruiter access using JWT and bcrypt password hashing.","Integrated Gemini API for candidate summaries.","Implemented CSV export for recruitment data."],
+flow:["Resume Upload","PDF Parsing","Information Extraction","Skill Matching","Candidate Scoring","AI Summary"]}];
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+function setLink(a,url){if(url){a.href=url}else{a.removeAttribute("href");a.classList.add("pending");a.setAttribute("aria-disabled","true");a.title="URL not added yet — edit LINKS in the page source"}}
+$$("[data-link]").forEach(a=>setLink(a,LINKS[a.dataset.link]));
+
+$("#skillgrid").innerHTML=Object.entries(SKILLS).map(([k,v])=>`<div class="card"><h3 class="cat">${k.replace("&","&amp;")}</h3><div class="tags">${v.map(t=>`<span class="tag">${t}</span>`).join("")}</div></div>`).join("");
+
+$("#projlist").innerHTML=PROJECTS.map(p=>`<article class="card proj rv${p.flag?' feat':''}" id="p-${p.id}">
+<div class="top"><div><h3 style="font-size:1.6rem">${p.name}</h3><div class="sub">${p.sub}</div></div>${p.flag?`<span class="flag">${p.flag}</span>`:""}</div>
+<p>${p.desc}</p><div class='viz'>${VIZ[p.id]}</div>
+<div class="tags" style="margin:0">${p.tech.map(t=>`<span class="tag">${t}</span>`).join("")}</div>
+<div class="flow" aria-label="Architecture">${p.flow.map(f=>`<span>${f}</span>`).join("<i>→</i>")}</div>
+<div class="det" id="d-${p.id}"><h4 style="margin:0 0 4px">Key engineering contributions</h4><ul class="ck">${p.pts.map(x=>`<li>${x}</li>`).join("")}</ul><p class="note" style="margin-top:14px">Screenshot placeholder — add real project images when available.</p></div>
+<div class="acts"><button class="btn pri" data-d="${p.id}" aria-expanded="false">View Details</button>
+<a class="btn" data-pl="${p.id}:github" target="_blank" rel="noopener">GitHub</a><a class="btn" data-pl="${p.id}:demo" target="_blank" rel="noopener">Live Demo</a></div></article>`).join("");
+$$("[data-pl]").forEach(a=>{const[i,k]=a.dataset.pl.split(":");setLink(a,PROJECT_LINKS[i][k])});
+$$("[data-d]").forEach(b=>b.onclick=()=>{const d=$("#d-"+b.dataset.d),o=d.classList.toggle("open");b.textContent=o?"Hide Details":"View Details";b.setAttribute("aria-expanded",o)});
+
+/* nav */
+$("#burger").onclick=e=>{const o=$("#links").classList.toggle("open");e.currentTarget.setAttribute("aria-expanded",o)};
+$$("#links a").forEach(a=>a.addEventListener("click",()=>$("#links").classList.remove("open")));
+const secs=$$("main section"),io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){$$("#links a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}}),{rootMargin:"-45% 0px -50% 0px"});
+secs.forEach(s=>io2.observe(s));
+
+/* reveal + counters */
+const RM=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);e.target.querySelectorAll("[data-n]").forEach(count)}}),{threshold:.12});
+$$(".rv").forEach(el=>io.observe(el));
+function count(el){const n=+el.dataset.n,suf=el.dataset.suf||"";if(RM)return;const t0=performance.now();(function f(t){const k=Math.min((t-t0)/1200,1),v=Math.round(n*(1-Math.pow(1-k,3)));el.textContent=v.toLocaleString("en-US")+(k===1?suf:"");if(k<1)requestAnimationFrame(f)})(t0)}
+
+/* neural network background */
+(function(){const c=$("#net");return;const x=c.getContext("2d");let W,H,P=[];const N=innerWidth<700?22:48;
+function rs(){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight}rs();addEventListener("resize",rs);
+for(let i=0;i<N;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3});
+(function d(){x.clearRect(0,0,W,H);P.forEach((p,i)=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+x.fillStyle="#a78bfa";x.beginPath();x.arc(p.x,p.y,1.8,0,7);x.fill();
+for(let j=i+1;j<N;j++){const q=P[j],dd=Math.hypot(p.x-q.x,p.y-q.y);if(dd<140){x.strokeStyle=`rgba(139,92,246,${.35*(1-dd/140)})`;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}});requestAnimationFrame(d)})()})();
+
+/* ===== AI assistant: answers only from this verified knowledge base ===== */
+const KB=[
+{k:["nyaya","legal","law","flagship"],a:"NyayaAI is Shivam’s flagship project: an AI-powered legal intelligence platform built around Indian criminal law. It uses a hybrid RAG architecture to give context-aware legal assessments and conversations. It indexes 1,059 statutory sections and 1,731 legal chunks across three Indian criminal law statutes, uses 384-dimensional embeddings, and has 1,553 passing automated backend and frontend tests."},
+{k:["rag","retrieval","rrf","embedding","vector","pgvector","semantic"],a:"Shivam’s RAG experience is in NyayaAI. The pipeline runs: Document Ingestion → Chunking → Embedding Generation → PostgreSQL/pgvector → Hybrid Retrieval → RRF → Gemini API → Contextual Response. Lexical and semantic retrieval are combined with Reciprocal Rank Fusion, and citations are validated."},
+{k:["backend","node","express","fastapi","flask","api","database","mongodb","postgres","stack","technolog"],a:"Backend technologies: Node.js, Express.js, FastAPI, Flask, SQLAlchemy and REST APIs. Databases and search: PostgreSQL, MongoDB, MySQL, pgvector and FAISS. Tooling includes Docker, Git, Alembic, Pytest and Vitest. Languages: C++, Python, JavaScript and TypeScript."},
+{k:["intern","voxket","experience","work","job"],a:"From March to June 2026, Shivam was a Software Development Intern at Voxket.ai. He built Node.js/Express/MongoDB REST APIs for an AI Agent Performance Dashboard covering success/failure rates, token usage, duration, hours saved and costs. He designed MongoDB schemas and aggregation pipelines, added auth, validation, pagination and filtering, and integrated the APIs with React. He also built a Flask Random Forest service that forecasts next-week token usage, evaluated with MSE."},
+{k:["machine learning","ml","random forest","forecast","predict","scikit","mse","model"],a:"Shivam has used ML in three places: a Random Forest forecasting service at Voxket.ai (next-week token usage), a Random Forest Regression model in the Smart Energy Meter project (consumption prediction from readings, voltage, current, season and day of week), and Sentence Transformer embeddings in NyayaAI. Models were evaluated with MSE."},
+{k:["interesting","technical","unique","stand","special"],a:"Technically interesting points: NyayaAI’s hybrid retrieval with RRF and citation validation, concurrency conflict detection and transactional message persistence, plus 1,553 passing tests. The Smart Energy Meter spans hardware to ML (ESP32 → Blynk → Node.js → MongoDB → React → forecasting). ResumeRank AI combines PDF parsing, rule-based scoring and AI summaries."},
+{k:["energy","iot","esp32","meter","blynk"],a:"The AI-Enabled IoT Smart Energy Meter links an ESP32 smart meter to Blynk Cloud, a Node.js backend, MongoDB, and a React dashboard with live monitoring, history, and cost estimation. A Random Forest model forecasts consumption and estimates future electricity costs."},
+{k:["resumerank","ats","applicant","recruit","resume parsing"],a:"ResumeRank AI is a full-stack applicant tracking system. It has recruiter authentication (JWT + bcrypt), job and application tracking, PDF resume parsing (Multer + pdf-parse), rule-based skill matching and scoring, Gemini-generated candidate summaries, and CSV export."},
+{k:["leetcode","achievement","linkpack","club","test"],a:"Achievements: 500+ LeetCode problems solved, 1,553 passing automated tests on NyayaAI, and membership of the technical team at Linkpack Club."},
+{k:["education","vit","vellore","cgpa","certif","college","degree","nptel","coursera"],a:"Shivam studies B.Tech in Computer Science and Engineering at Vellore Institute of Technology (2023–2027, CGPA 8.8/10). Certifications: Meta Full Stack Development Professional Certificate (Coursera) and NPTEL Introduction to Machine Learning, IIT Madras (Elite + Silver, Top 5%)."},
+{k:["contact","email","hire","reach","connect"],a:"You can email Shivam at shivamkrishna24@gmail.com, or use the Contact section for his profile links."},
+{k:["who","about","shivam","yourself","introduce"],a:"Shivam Krishna is a Software Engineer (CSE student at VIT) focused on backend engineering, AI/ML and full-stack development. He has built hybrid RAG systems, ML-integrated backends and full-stack products. Ask me about his projects, experience or skills."}];
+const SUG=["Tell me about Shivam’s NyayaAI project.","What backend technologies does Shivam use?","Explain his internship experience.","What is his experience with RAG?","How has he used machine learning in his projects?","What makes his projects technically interesting?"];
+let last=null;
+function answer(q){q=q.toLowerCase();let best=null,sc=0;for(const e of KB){const s=e.k.reduce((n,k)=>n+(q.includes(k)?k.length:0),0);if(s>sc){sc=s;best=e}}
+if(!best&&last&&/(more|that|it|detail|architecture|explain)/.test(q))return last.a+"\n\n(Ask about a specific project, skill or the internship for more.)";
+if(!best)return "I can only answer from Shivam’s verified portfolio details, and I don’t have that. Try asking about his projects, internship, skills, education or achievements — or email shivamkrishna24@gmail.com.";
+last=best;return best.a}
+const msgs=$("#msgs");
+function add(t,c){const d=document.createElement("div");d.className="m "+c;d.textContent=t;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d}
+function ask(q){if(!q.trim())return;add(q,"u");$("#sg").style.display="none";const t=add("","a typing");t.innerHTML="<span></span><span></span><span></span>";
+setTimeout(()=>{t.remove();add(answer(q),"a")},RM?0:700)}
+$("#sg").innerHTML=SUG.map(s=>`<button type="button">${s}</button>`).join("");
+$$("#sg button").forEach(b=>b.onclick=()=>ask(b.textContent));
+$("#cf").onsubmit=e=>{e.preventDefault();const v=$("#ci").value;$("#ci").value="";ask(v)};
+function tog(o){$("#chat").classList.toggle("open",o);$("#fab").setAttribute("aria-expanded",o);if(o)$("#ci").focus()}
+$("#fab").onclick=()=>tog(!$("#chat").classList.contains("open"));$("#cx").onclick=()=>tog(false);
+addEventListener("keydown",e=>{if(e.key==="Escape")tog(false)});
+
+/* ===== extra motion & portrait ===== */
+const PHOTO="assets\Gemini_Generated_Image.png"; /* paste a data:image/... URI here to keep your photo permanently */
+function showPhoto(src){$("#phtxt").outerHTML='<img src="'+src+'" alt="Shivam Krishna">'}
+if(PHOTO)showPhoto(PHOTO);
+$("#phin").onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>showPhoto(r.result);r.readAsDataURL(f)};
+const mqs=["Python","TypeScript","React","Node.js","FastAPI","PostgreSQL","pgvector","Hybrid RAG","Docker","MongoDB","Gemini API","Scikit-learn"].map(t=>`<span>✦ ${t}</span>`).join("");
+$("#mqi").innerHTML=mqs+mqs;
+if(!RM){
+ const words=["backend systems","RAG pipelines","ML-powered products","full-stack apps"];let wi=0,ci=0,del=false;
+ (function ty(){const w=words[wi];$("#rot").textContent=w.slice(0,ci);if(!del&&ci===w.length){del=true;return setTimeout(ty,1500)}if(del&&ci===0){del=false;wi=(wi+1)%words.length}ci+=del?-1:1;setTimeout(ty,del?35:75)})();
+ const bar=document.createElement("div");bar.id="bar";document.body.appendChild(bar);
+ addEventListener("scroll",()=>{bar.style.width=scrollY/(document.documentElement.scrollHeight-innerHeight)*100+"%"},{passive:true});
+ if(matchMedia("(hover:hover)").matches){
+  const g=document.createElement("div");g.id="glow";document.body.appendChild(g);
+  const ph=$("#ph"),chips=$$(".chip");
+  addEventListener("mousemove",e=>{g.style.left=e.clientX+"px";g.style.top=e.clientY+"px";
+   const r=ph.getBoundingClientRect(),dx=(e.clientX-(r.left+r.width/2))/innerWidth,dy=(e.clientY-(r.top+r.height/2))/innerHeight;
+   if(r.bottom>0&&r.top<innerHeight){ph.style.transform=`perspective(900px) rotateY(${dx*14}deg) rotateX(${-dy*14}deg)`;chips.forEach(c=>{const d=+c.dataset.d;c.style.transform=`translate(${dx*d*3}px,${dy*d*3}px)`})}});
+  document.addEventListener("mouseover",e=>{const c=e.target.closest(".card");if(c)c.classList.add("tilt")});
+  document.addEventListener("mousemove",e=>{const c=e.target.closest(".card");if(!c)return;const r=c.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+   c.style.setProperty("--mx",x+"px");c.style.setProperty("--my",y+"px");
+   if(!c.classList.contains("proj")&&!c.classList.contains("tl"))c.style.transform=`perspective(800px) rotateX(${(.5-y/r.height)*7}deg) rotateY(${(x/r.width-.5)*7}deg) translateY(-5px)`});
+  document.addEventListener("mouseout",e=>{const c=e.target.closest(".card");if(c&&!c.contains(e.relatedTarget)){c.style.transform="";c.classList.remove("tilt")}});
+  $$(".btn").forEach(b=>{b.addEventListener("mousemove",e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.2}px,${(e.clientY-r.top-r.height/2)*.3}px)`});b.addEventListener("mouseleave",()=>b.style.transform="")});
+ }
+}
+add("Hi! I’m Shivam’s AI Assistant. Ask me about his projects, experience, skills or achievements.","a");
+
+/* ===== v3: interactive layer ===== */
+/* 3D neural cloud, mouse-lerped, paused offscreen */
+(function(){const c=$('#net'),x=c.getContext('2d');let W,H,vis=true;const N=innerWidth<700?36:70,P=[];
+function rs(){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight}rs();addEventListener('resize',rs);
+for(let i=0;i<N;i++){const a=Math.random()*6.283,b=Math.acos(2*Math.random()-1),r=200+Math.random()*180;P.push([r*Math.sin(b)*Math.cos(a),r*Math.sin(b)*Math.sin(a),r*Math.cos(b)])}
+let mx=0,my=0,tx=0,ty=0,ry=0;addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(c);
+function f(){if(vis){mx+=(tx-mx)*.05;my+=(ty-my)*.05;if(!RM)ry+=.0025;const A=ry+mx*1.3,B=my*.9,ca=Math.cos(A),sa=Math.sin(A),cb=Math.cos(B),sb=Math.sin(B),cx=W*(innerWidth<860?.5:.68),cy=H*.5,S=[];x.clearRect(0,0,W,H);
+for(const p of P){const X=p[0]*ca-p[2]*sa;let Z=p[0]*sa+p[2]*ca;const Y=p[1]*cb-Z*sb;Z=p[1]*sb+Z*cb;const k=700/(700+Z+300);S.push([cx+X*k,cy+Y*k,k])}
+for(let i=0;i<N;i++){const a=S[i];for(let j=i+1;j<N;j++){const b=S[j],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(d<110){x.strokeStyle=`rgba(139,92,246,${.4*(1-d/110)*a[2]})`;x.beginPath();x.moveTo(a[0],a[1]);x.lineTo(b[0],b[1]);x.stroke()}}x.fillStyle=`rgba(167,139,250,${Math.min(1,a[2]*.9)})`;x.beginPath();x.arc(a[0],a[1],2.4*a[2],0,7);x.fill()}}
+if(!RM)requestAnimationFrame(f)}f()})();
+
+/* custom cursor: dot + lerped ring */
+if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!RM){document.body.classList.add('cur');const d=document.createElement('div'),r=document.createElement('div');d.id='cd';r.id='cr';document.body.append(r,d);let mx=-100,my=-100,rx=-100,ry=-100;
+addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;d.style.transform=`translate(${mx}px,${my}px)`},{passive:true});
+(function l(){rx+=(mx-rx)*.16;ry+=(my-ry)*.16;r.style.transform=`translate(${rx}px,${ry}px)`;requestAnimationFrame(l)})();
+document.addEventListener('pointerover',e=>r.classList.toggle('h',!!e.target.closest('a,button,label,.tag,.chip,input')))}
+
+/* headings, project tags, flow pulse */
+$$('h2').forEach(h=>h.classList.add('hd'));
+$$('.proj').forEach(p=>p.querySelectorAll('.tag').forEach((t,i)=>t.style.setProperty('--i',i)));
+$$('.flow').forEach(f=>f.querySelectorAll('span').forEach((s,i)=>s.style.setProperty('--i',i)));
+
+/* project cards: 3D tilt + layered parallax */
+if(matchMedia('(hover:hover)').matches&&!RM)$$('.proj').forEach(c=>{const v=c.querySelector('.viz');c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(1000px) rotateX(${-y*6}deg) rotateY(${x*8}deg) scale(1.01)`;v.style.transform=`translate3d(${x*14}px,${y*10}px,40px)`});c.addEventListener('mouseleave',()=>v.style.transform='')});
+
+/* technology ecosystem: verified usage only (N=NyayaAI E=Energy Meter R=ResumeRank V=Voxket.ai) */
+const PN={N:'NyayaAI',E:'Smart Energy Meter',R:'ResumeRank AI',V:'Voxket.ai'};
+const T={'Python':['NEV','FastAPI backend and embeddings in NyayaAI, the forecasting model in the Smart Energy Meter, and the Flask forecasting service at Voxket.ai.'],
+'TypeScript':['N','Used with React in the NyayaAI frontend.'],
+'Node.js':['VER','Backend REST APIs at Voxket.ai, the Smart Energy Meter backend, and ResumeRank AI.'],
+'Express.js':['VER','API layer for the Voxket.ai dashboard, the Smart Energy Meter backend and ResumeRank AI.'],
+'FastAPI':['N','Backend framework for NyayaAI’s modular REST APIs.'],
+'Flask':['V','Hosts the Random Forest forecasting service integrated with the Node.js backend.'],
+'SQLAlchemy':['N','ORM layer for NyayaAI, alongside Alembic migrations.'],
+'REST APIs':['NVE','Designed for NyayaAI, the Voxket.ai dashboard and the Smart Energy Meter.'],
+'React.js':['NVER','Frontends for NyayaAI, the Smart Energy Meter dashboard and ResumeRank AI; integrated with backend APIs at Voxket.ai.'],
+'PostgreSQL':['N','Stores NyayaAI’s data, including legal chunks and embeddings via pgvector.'],
+'pgvector':['N','Vector storage for NyayaAI’s 384-dimensional embeddings.'],
+'MongoDB':['VER','Schemas and aggregation pipelines at Voxket.ai, timestamped energy readings in the Smart Energy Meter, and ResumeRank AI data.'],
+'Scikit-learn':['EV','Random Forest forecasting: energy consumption prediction in the Smart Energy Meter and token-usage forecasting at Voxket.ai, evaluated with MSE.'],
+'Random Forest':['EV','Powers next-week token forecasts at Voxket.ai and consumption prediction in the Smart Energy Meter.'],
+'Sentence Transformers':['N','Generates the 384-dimensional embeddings behind NyayaAI’s semantic retrieval.'],
+'Hybrid RAG':['N','NyayaAI combines lexical and semantic retrieval with Reciprocal Rank Fusion, then Gemini and citation validation.'],
+'Gemini API':['NR','Generation step in NyayaAI and candidate summaries in ResumeRank AI.'],
+'Docker':['N','Used in NyayaAI.'],'Alembic':['N','Database migrations in NyayaAI.'],
+'Authentication':['NRV','JWT + Argon2 in NyayaAI, JWT + bcrypt in ResumeRank AI, and authentication/authorization at Voxket.ai.'],
+'API Design':['NV','Applied in NyayaAI and the Voxket.ai dashboard APIs.']};
+$('#skillgrid').insertAdjacentHTML('afterend','<div class="card" id="tp" aria-live="polite"><p>Hover, focus or tap a technology to see where it was used.</p></div>');
+const tags=$$('#skillgrid .tag');
+tags.forEach(t=>{t.tabIndex=0;const n=t.textContent,i=T[n],s=i?i[0]:'';
+const on=()=>{tags.forEach(o=>{const os=(T[o.textContent]||[''])[0],rel=!!s&&o!==t&&[...s].some(c=>os.includes(c));o.classList.toggle('rel',o===t||rel);o.classList.toggle('dim',!!s&&o!==t&&!rel)});
+$('#tp').innerHTML=`<b>${n}</b><p style='margin-top:6px'>${i?i[1]:'Part of Shivam’s toolkit — see the projects for context.'}</p>${[...s].map(c=>`<span class='pj'>${PN[c]}</span>`).join('')}`};
+t.onmouseenter=t.onfocus=t.onclick=on;t.onmouseleave=t.onblur=()=>tags.forEach(o=>o.classList.remove('rel','dim'))});
+
+/* experience timeline: scroll-drawn line, progressive reveal */
+const tl=$('.tl');if(tl){tl.insertAdjacentHTML('afterbegin','<i class="tlf"></i>');const lis=[...tl.querySelectorAll('li')];
+const lio=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('lv')),{threshold:.6});
+lis.forEach(li=>{const ml=/Flask|Random|Predicted|MSE/.test(li.textContent);li.insertAdjacentHTML('afterbegin',`<em class='bd${ml?' ml':''}'>${ml?'ML':'Backend'}</em>`);if(!RM){li.classList.add('lr');lio.observe(li)}});
+const tp=()=>{const r=tl.getBoundingClientRect();tl.style.setProperty('--pg',Math.min(1,Math.max(0,(innerHeight*.6-r.top)/r.height))*100+'%')};addEventListener('scroll',tp,{passive:true});tp()}
+
+/* scroll indicator + AI orb highlight */
+const sci=$('.scroll');sci.style.cursor='pointer';sci.onclick=()=>$('#about').scrollIntoView({behavior:RM?'auto':'smooth'});
+addEventListener('scroll',()=>{sci.style.opacity=Math.max(0,1-scrollY/280)},{passive:true});
+const fab=$('#fab');addEventListener('pointermove',e=>{const r=fab.getBoundingClientRect();fab.style.setProperty('--gx',Math.min(80,Math.max(20,(e.clientX-r.left)/r.width*100))+'%');fab.style.setProperty('--gy',Math.min(80,Math.max(20,(e.clientY-r.top)/r.height*100))+'%')},{passive:true});
+
+/* ===== v4: cinematic intro + hero scroll story ===== */
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),seg=(t,a,b)=>cl((t-a)/(b-a)),EO=t=>1-Math.pow(1-t,3),EI=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+$('.lead').textContent='Software Engineer focused on Backend Engineering, Artificial Intelligence, Machine Learning, and Full-Stack Development.';
+function fin(){document.body.classList.remove('intro');document.body.classList.add('go');['#cin','#idn','#skip'].forEach(s=>{const e=$(s);e&&e.remove()})}
+if(RM)fin();else try{
+document.body.classList.add('intro');
+const cv=$('#cv'),x=cv.getContext('2d'),ov=$('#ov'),sc=$('#scrim'),idn=$('#idn'),cw=$('#cw'),mob=innerWidth<700,dpr=mob?1:Math.min(devicePixelRatio||1,1.5);
+$('#nm').innerHTML=[...'SHIVAM KRISHNA'].map((c,i)=>`<span style='--i:${i}'${i>6?" class='grad'":''}>${c===' '?'&nbsp;':c}</span>`).join('');
+let W,H,D,dead=false,raf;const rs=()=>{W=innerWidth;H=innerHeight;D=Math.hypot(W,H);cv.width=W*dpr;cv.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0)};rs();addEventListener('resize',rs);
+const ST=[],IN=[],BU=[],n=mob?70:140;for(let i=0;i<(mob?25:50);i++)ST.push({x:Math.random(),y:Math.random(),s:Math.random()*1.2+.5,p:Math.random()*6});
+for(let i=0;i<n;i++){IN.push({a:Math.random()*6.283,r:.25+Math.random()*.55,s:Math.random()*1.6+.6,w:(Math.random()+.5)*2});BU.push({a:Math.random()*6.283,v:.35+Math.random()*.9,s:Math.random()*2+.6,l:.04+Math.random()*.1})}
+const glow=(px,py,r,c,a)=>{const g=x.createRadialGradient(px,py,0,px,py,r);g.addColorStop(0,`rgba(${c},${a})`);g.addColorStop(1,`rgba(${c},0)`);x.fillStyle=g;x.beginPath();x.arc(px,py,r,0,7);x.fill()};
+const ring=(r,w,a,c='167,139,250')=>{x.strokeStyle=`rgba(${c},${a})`;x.lineWidth=w;x.beginPath();x.arc(W/2,H/2,r,0,7);x.stroke()};
+const t0=performance.now();let g1=0,oa=0,ob=0,oc=0,od=0;
+const kd=e=>{if(e.key==='Escape')end()};addEventListener('keydown',kd);$('#skip').onclick=end;
+function end(){if(dead)return;dead=true;cancelAnimationFrame(raf);removeEventListener('resize',rs);removeEventListener('keydown',kd);fin()}
+function frame(t){const X=W/2,Y=H/2,m=Math.min(W,H),vo=seg(t,0,400),fo=seg(t,400,1000),bo=seg(t,1000,1400),b2=seg(t,1000,1900),po=seg(t,1400,2350);
+x.clearRect(0,0,W,H);x.globalCompositeOperation='lighter';
+ST.forEach(s=>{const y=(((s.y*H-t*.02*s.s)%H)+H)%H;x.fillStyle=`rgba(167,139,250,${(.2+.2*Math.sin(t/500+s.p))*cl(t/300)*(1-bo)})`;x.fillRect(s.x*W,y,s.s,s.s)});
+if(t<1400){const cr=(3+vo*5+EO(fo)*34)*(1-bo*.6),ca=(.25*vo+.75*fo)*(1-bo);glow(X,Y,cr*4,'139,92,246',ca*.6);glow(X,Y,cr*1.6,'200,180,255',ca);glow(X,Y,cr*.5,'255,255,255',ca)}
+if(fo>0&&t<1400){const u=EO(fo);IN.forEach(p=>{const rr=(1-u)*D*p.r*.6+10,a=p.a+fo*p.w*3;x.fillStyle=`rgba(196,181,253,${fo*(1-bo)*.9})`;x.beginPath();x.arc(X+Math.cos(a)*rr,Y+Math.sin(a)*rr,p.s,0,7);x.fill()});
+x.setLineDash([6,10]);x.lineDashOffset=-t*.05;for(let i=0;i<3;i++)ring(40+i*28+Math.sin(t/200+i)*3,1.2,fo*.5*(1-bo));x.setLineDash([]);
+x.strokeStyle=`rgba(255,255,255,${fo*.5*(1-bo)})`;x.lineWidth=1;for(let i=0;i<6;i++){const a=t/250+i*1.05,l=30+Math.sin(t/90+i*2)*14;x.beginPath();x.moveTo(X+Math.cos(a)*30,Y+Math.sin(a)*30);x.lineTo(X+Math.cos(a)*(30+l),Y+Math.sin(a)*(30+l));x.stroke()}}
+if(t>=1000&&t<1900){const fl=Math.sin(Math.PI*seg(t,1000,1300))*.5;if(fl>0)glow(X,Y,D*.6,'225,210,255',fl);
+if(t<1500){const sw=EO(bo)*D*.55;ring(sw,2+8*(1-bo),.8*(1-bo));ring(sw*.7,3,.5*(1-bo));ring(sw*.45,2,.4*(1-bo),'99,102,241')}
+const dd=EO(b2);BU.forEach(p=>{const d1=dd*D*p.v*.7,d0=d1*(1-p.l*3);x.strokeStyle=`rgba(216,196,255,${(1-b2)*.8})`;x.lineWidth=p.s;x.beginPath();x.moveTo(X+Math.cos(p.a)*d0,Y+Math.sin(p.a)*d0);x.lineTo(X+Math.cos(p.a)*d1,Y+Math.sin(p.a)*d1);x.stroke()})}
+const sh=t>1000&&t<1350?5*(1-seg(t,1000,1350)):0;cw.style.transform=sh?`translate(${Math.sin(t*.09)*sh}px,${Math.cos(t*.11)*sh}px)`:'';
+if(po>0){const R=m*.12+EI(po)*(D*.62-m*.12),al=1-seg(t,2150,2400);ov.style.setProperty('--r',R*.96+'px');
+if(al>0){ring(R,16,.14*al);ring(R,4,.9*al);ring(R-8,1.5,.6*al,'99,102,241');x.lineCap='round';x.strokeStyle=`rgba(255,255,255,${.7*al})`;x.lineWidth=5;for(let k=0;k<3;k++){const a=t/380+k*2.09;x.beginPath();x.arc(X,Y,R+2,a,a+.8);x.stroke()}
+IN.forEach(p=>{const a=p.a+t*.0008*p.w,rr=R+(p.r-.5)*60+po*po*30*p.s;x.fillStyle=`rgba(196,181,253,${.8*al})`;x.beginPath();x.arc(X+Math.cos(a)*rr,Y+Math.sin(a)*rr,p.s,0,7);x.fill()})}}
+if(t>1350&&!g1){g1=1;document.body.classList.add('go')}
+sc.style.opacity=.7*seg(t,1800,2000)*(1-seg(t,2750,3000));
+if(t>1800&&!oa){oa=1;idn.classList.add('a')}if(t>2050&&!ob){ob=1;idn.classList.add('b')}if(t>2300&&!oc){oc=1;idn.classList.add('c')}if(t>2750&&!od){od=1;idn.classList.add('out')}
+if(t>3100)end()}
+function f(now){if(dead)return;try{frame(now-t0)}catch(e){return end()}raf=requestAnimationFrame(f)}
+raf=requestAnimationFrame(f);
+}catch(e){fin()}
+
+/* hero depth parallax, hero scroll exit, statement scroll reveal */
+(function(){const home=$('#home'),stm=$('#statement');
+if(RM){['--a1','--a2','--a3'].forEach(k=>stm.style.setProperty(k,1));return}
+let tx=0,ty=0,mx=0,my=0;addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+(function lp(){if(!document.hidden){mx+=(tx-mx)*.06;my+=(ty-my)*.06;const hp=cl(scrollY/innerHeight);
+if(hp<1){home.style.setProperty('--mx',mx.toFixed(3));home.style.setProperty('--my',my.toFixed(3))}home.style.setProperty('--hp',hp.toFixed(3));
+const r=stm.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight){const p=cl(-r.top/(r.height-innerHeight));stm.style.setProperty('--p',p.toFixed(3));[['--a1',.05,.3],['--a2',.28,.55],['--a3',.52,.78]].forEach(([k,a,b])=>stm.style.setProperty(k,seg(p,a,b).toFixed(3)))}}
+requestAnimationFrame(lp)})()})();
+</script>
+</body>
+</html>
